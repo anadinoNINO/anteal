@@ -1,0 +1,25 @@
+{
+    "name": "Jeanette Perez",
+    "age": 9,
+    "address": {
+        "street": "Jacob Viaduct",
+        "city": "Bakershire",
+        "state": "Nevada",
+        "zip": "76343"
+    },
+    "contact": {
+        "phone": "(733)875-2154x3460",
+        "servicePhone": "800347927"
+    },
+    "birthday": "2016-09-02",
+    "ip": "8.88.149.19",
+    "foo": "bar",
+    "profile": {
+        "about": "Guess audience unit response record skill. Performance behavior thing subject long style energy maybe. Cause left if around.",
+        "bio": "Similar indicate not thus type position. American consider finish require threat. Station almost reduce performance strategy set everyone."
+    },
+    "currency": [
+        "BBD",
+        "Barbadian dollar"
+    ]
+}
