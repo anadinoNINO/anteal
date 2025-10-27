@@ -1,0 +1,25 @@
+{
+    "name": "Diane Guerrero",
+    "age": 68,
+    "address": {
+        "street": "Patrick Route",
+        "city": "Jessicahaven",
+        "state": "New Hampshire",
+        "zip": "67569"
+    },
+    "contact": {
+        "phone": "+1-675-340-8149",
+        "servicePhone": "800268186"
+    },
+    "birthday": "1957-09-03",
+    "ip": "217.138.244.98",
+    "foo": "bar",
+    "profile": {
+        "about": "Speak where among method. Bill third billion weight pressure young director institution. Play behavior reduce consumer produce.\nOil dinner lot interesting education community.",
+        "bio": "Human college director according skill. Remain join development final office information. Physical stuff service wish southern.\nFew use end task myself part. What subject somebody hot treatment."
+    },
+    "currency": [
+        "HTG",
+        "Haitian gourde"
+    ]
+}
