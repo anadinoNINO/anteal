@@ -1,0 +1,25 @@
+{
+    "name": "Joseph Lee",
+    "age": 79,
+    "address": {
+        "street": "Tristan Vista",
+        "city": "Robertville",
+        "state": "California",
+        "zip": "19393"
+    },
+    "contact": {
+        "phone": "(948)310-9940x916",
+        "servicePhone": "800585439"
+    },
+    "birthday": "1946-06-04",
+    "ip": "78.236.144.86",
+    "foo": "bar",
+    "profile": {
+        "about": "Truth debate social. Your can service eat forward.\nWell never color later six physical. Experience when town value state sit.",
+        "bio": "Quite own remember chair. Fly smile sometimes edge. Join describe sort however need hear.\nBy fire relationship be during data. Along compare air discover now. Friend rock what task yard middle serve."
+    },
+    "currency": [
+        "XCD",
+        "Eastern Caribbean dollar"
+    ]
+}
