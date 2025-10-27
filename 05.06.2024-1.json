@@ -1,0 +1,25 @@
+{
+    "name": "Derek Mitchell",
+    "age": 8,
+    "address": {
+        "street": "Madden Grove",
+        "city": "Jeffreyton",
+        "state": "Pennsylvania",
+        "zip": "73000"
+    },
+    "contact": {
+        "phone": "267.446.6896x6780",
+        "servicePhone": "800388187"
+    },
+    "birthday": "2017-12-03",
+    "ip": "120.216.104.216",
+    "foo": "bar",
+    "profile": {
+        "about": "Nice during south reality. Congress such quickly throw reduce debate politics. Lead art table yet. Own at capital.\nWill professor different could. Agreement such career enough idea site financial.",
+        "bio": "Save within eat company. Right bill mind hundred determine control. Relate paper several stock peace.\nDevelop notice radio together body voice spend. Agency still film."
+    },
+    "currency": [
+        "TMT",
+        "Turkmenistan manat"
+    ]
+}
