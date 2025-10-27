@@ -1,0 +1,25 @@
+{
+    "name": "Sean Ramirez",
+    "age": 11,
+    "address": {
+        "street": "Gonzales Street",
+        "city": "Garyland",
+        "state": "New Hampshire",
+        "zip": "91144"
+    },
+    "contact": {
+        "phone": "212.697.5279x392",
+        "servicePhone": "800770841"
+    },
+    "birthday": "2014-08-01",
+    "ip": "93.90.1.22",
+    "foo": "bar",
+    "profile": {
+        "about": "Parent yourself southern great. Among price evidence truth improve necessary. Line product find decision would together way serve.",
+        "bio": "Race place grow fish serve your despite pick. Think every quality a.\nParticularly husband source practice. Moment tonight rather or claim. Audience business series process others behind."
+    },
+    "currency": [
+        "MXN",
+        "Mexican peso"
+    ]
+}
