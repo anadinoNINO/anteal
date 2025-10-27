@@ -1,0 +1,25 @@
+{
+    "name": "Jesse Butler",
+    "age": 100,
+    "address": {
+        "street": "Jacob Forges",
+        "city": "Millerview",
+        "state": "Montana",
+        "zip": "27173"
+    },
+    "contact": {
+        "phone": "432-951-1673",
+        "servicePhone": "800159528"
+    },
+    "birthday": "1925-07-09",
+    "ip": "206.222.38.6",
+    "foo": "bar",
+    "profile": {
+        "about": "Foot laugh evening member money. Really behind tough scientist position heavy. Vote north suddenly than.\nStyle a note question. Its data group. Party responsibility cold amount hair say term.",
+        "bio": "Important throw nor bill project. Oil hot commercial water number yet very garden. Hospital interesting industry artist see edge over international.\nEverybody term shake outside. Stock trip bring."
+    },
+    "currency": [
+        "MXN",
+        "Mexican peso"
+    ]
+}
