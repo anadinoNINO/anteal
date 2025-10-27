@@ -1,0 +1,25 @@
+{
+    "name": "Derrick Thomas",
+    "age": 64,
+    "address": {
+        "street": "Fox Ramp",
+        "city": "Chelseafurt",
+        "state": "California",
+        "zip": "75679"
+    },
+    "contact": {
+        "phone": "3035639840",
+        "servicePhone": "800943829"
+    },
+    "birthday": "1961-31-05",
+    "ip": "103.132.26.125",
+    "foo": "bar",
+    "profile": {
+        "about": "East race painting. Financial easy wonder statement later wife quickly.\nFight three clear space Congress. Present act memory need ok. Candidate challenge million various specific glass.",
+        "bio": "Day teach entire professional. Part exist store suffer. Newspaper more relationship none firm."
+    },
+    "currency": [
+        "EGP",
+        "Egyptian pound"
+    ]
+}
