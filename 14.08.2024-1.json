@@ -1,0 +1,25 @@
+{
+    "name": "Kimberly Cantrell",
+    "age": 91,
+    "address": {
+        "street": "Dustin Forks",
+        "city": "New Toddburgh",
+        "state": "Indiana",
+        "zip": "50723"
+    },
+    "contact": {
+        "phone": "709.562.3715x394",
+        "servicePhone": "800520419"
+    },
+    "birthday": "1934-28-10",
+    "ip": "222.1.124.115",
+    "foo": "bar",
+    "profile": {
+        "about": "Special yeah range run thank strategy per. Hope until law region early case. From drop scene economy hand than name.",
+        "bio": "Knowledge third identify black recent affect success. Friend form toward however. Market management yeah.\nRecord friend him point moment respond five."
+    },
+    "currency": [
+        "BMD",
+        "Bermudian dollar"
+    ]
+}
