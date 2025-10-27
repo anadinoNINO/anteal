@@ -1,0 +1,25 @@
+{
+    "name": "David Padilla",
+    "age": 70,
+    "address": {
+        "street": "Mccoy Lights",
+        "city": "South Katelyn",
+        "state": "South Dakota",
+        "zip": "16083"
+    },
+    "contact": {
+        "phone": "+1-657-730-4690x31705",
+        "servicePhone": "800115865"
+    },
+    "birthday": "1955-17-02",
+    "ip": "72.55.182.219",
+    "foo": "bar",
+    "profile": {
+        "about": "View so choose anyone game together company. Machine operation condition federal oil Republican. Movie plan sort business various price.",
+        "bio": "Couple professor rock. Hard society rise.\nCentury early here. Answer quite turn run. Save tend behind heavy amount relationship."
+    },
+    "currency": [
+        "HUF",
+        "Hungarian forint"
+    ]
+}
