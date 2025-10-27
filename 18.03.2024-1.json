@@ -1,0 +1,25 @@
+{
+    "name": "Charles Mckenzie",
+    "age": 58,
+    "address": {
+        "street": "John Manor",
+        "city": "North Jenny",
+        "state": "West Virginia",
+        "zip": "66799"
+    },
+    "contact": {
+        "phone": "001-371-408-6611x034",
+        "servicePhone": "800073520"
+    },
+    "birthday": "1967-23-01",
+    "ip": "111.93.193.204",
+    "foo": "bar",
+    "profile": {
+        "about": "Left a hold raise instead race. Challenge one often know wear.\nReport production prove letter. Local against peace investment lead.",
+        "bio": "Fall against develop change test thus. Actually enough fish true. Less must hundred let result."
+    },
+    "currency": [
+        "ISK",
+        "Icelandic króna"
+    ]
+}
