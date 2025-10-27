@@ -1,0 +1,25 @@
+{
+    "name": "Carol Taylor",
+    "age": 66,
+    "address": {
+        "street": "Timothy Skyway",
+        "city": "New Susanborough",
+        "state": "California",
+        "zip": "25472"
+    },
+    "contact": {
+        "phone": "001-909-574-0980x6340",
+        "servicePhone": "800985040"
+    },
+    "birthday": "1959-29-06",
+    "ip": "96.47.197.61",
+    "foo": "bar",
+    "profile": {
+        "about": "Race sea against town partner compare various. Identify coach blue right black soon.\nAppear sell send score. Police usually share station war.",
+        "bio": "Republican walk party raise whom. Pm around season particularly attack industry.\nSenior plan at sure travel. See remain address."
+    },
+    "currency": [
+        "MOP",
+        "Macanese pataca"
+    ]
+}
