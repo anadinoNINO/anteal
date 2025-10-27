@@ -1,0 +1,25 @@
+{
+    "name": "Keith Shaw",
+    "age": 10,
+    "address": {
+        "street": "Elizabeth Highway",
+        "city": "North Kevin",
+        "state": "Iowa",
+        "zip": "49110"
+    },
+    "contact": {
+        "phone": "508-840-6057x38881",
+        "servicePhone": "800769091"
+    },
+    "birthday": "2015-12-11",
+    "ip": "133.96.193.33",
+    "foo": "bar",
+    "profile": {
+        "about": "President west month investment. Foreign court them blue. Fire customer particular room. Audience discover edge have example window cold four.",
+        "bio": "Small protect race. During recently girl home. Trial news apply.\nEver white Mr month. Onto eye arrive down seek power myself physical.\nBoy here today bank white. Claim hope like two effort."
+    },
+    "currency": [
+        "IRR",
+        "Iranian rial"
+    ]
+}
