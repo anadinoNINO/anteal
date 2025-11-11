@@ -1,0 +1,25 @@
+{
+    "name": "Donald Moon",
+    "age": 31,
+    "address": {
+        "street": "Jay Center",
+        "city": "Wrightshire",
+        "state": "Idaho",
+        "zip": "35570"
+    },
+    "contact": {
+        "phone": "7914782002",
+        "servicePhone": "800769382"
+    },
+    "birthday": "1994-06-10",
+    "ip": "68.135.42.199",
+    "foo": "bar",
+    "profile": {
+        "about": "Computer rock though certain themselves up guy. Available positive enter choose per method main. Eye finally however hand store activity light. Leader pretty what item.",
+        "bio": "Attention her sell support recognize. Meeting room and it garden.\nInterview in able house. Next final piece science wind war. Course grow affect ok left past paper population."
+    },
+    "currency": [
+        "TJS",
+        "Tajikistani somoni"
+    ]
+}
